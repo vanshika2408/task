@@ -1,0 +1,48 @@
+const mockWorkers = [
+  {
+    id: 1,
+    name: "Ravi Kumar",
+    category: "Electrician",
+    rating: 4.7,
+    reviews: 120,
+    price: 350,
+    distance: 2.3,
+    status: "Online",
+    photo: "https://randomuser.me/api/portraits/men/32.jpg",
+  },
+  {
+    id: 2,
+    name: "Amit Verma",
+    category: "Plumber",
+    rating: 4.2,
+    reviews: 89,
+    price: 400,
+    distance: 5.0,
+    status: "Away",
+    photo: "https://randomuser.me/api/portraits/men/45.jpg",
+  },
+  {
+    id: 3,
+    name: "Suresh Singh",
+    category: "Carpenter",
+    rating: 4.9,
+    reviews: 210,
+    price: 500,
+    distance: 1.8,
+    status: "Busy",
+    photo: "https://randomuser.me/api/portraits/men/12.jpg",
+  },
+  {
+    id: 4,
+    name: "Anil Patel",
+    category: "Electrician",
+    rating: 3.8,
+    reviews: 56,
+    price: 300,
+    distance: 4.1,
+    status: "Offline",
+    photo: "https://randomuser.me/api/portraits/men/27.jpg",
+  },
+];
+
+export default mockWorkers;
